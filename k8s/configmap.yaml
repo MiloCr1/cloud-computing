@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: storingsmelder-config
+data:
+  APP_TITEL: Storingsmelder
+  POSTGRES_DB: storingsmelder
+  POSTGRES_USER: storingsmelder
+  DB_HOST: db

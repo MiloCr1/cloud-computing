@@ -13,3 +13,6 @@ data/
 .idea/
 .DS_Store
 .env
+
+# Kubernetes secrets
+k8s/secret.yaml
